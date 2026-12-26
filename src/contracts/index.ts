@@ -6,3 +6,4 @@
 export * from './manifest';
 export * from './graph';
 export * from './stream';
+export * from './gauge';
